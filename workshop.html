@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workshop Registration Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🚀 Workshop Registration Portal</h1>
+        <p>Register and get instant confirmation</p>
+    </div>
+
+    <div class="dashboard">
+        <div class="box">
+            <h2 id="count">0</h2>
+            <p>Total Registrations</p>
+        </div>
+
+        <div class="box">
+            <h2>Live</h2>
+            <p>Workshop Status</p>
+        </div>
+    </div>
+
+    <div class="form-card">
+        <form id="form">
+            <input type="text" id="name" placeholder="Enter Name" required>
+
+            <input type="email" id="email" placeholder="Enter Email" required>
+
+            <select id="workshop" required>
+                <option value="">Select Workshop</option>
+                <option>Web Development</option>
+                <option>React JS</option>
+                <option>AI & Machine Learning</option>
+                <option>Cyber Security</option>
+            </select>
+
+            <button type="submit">Register Now</button>
+        </form>
+
+        <div id="message"></div>
+    </div>
+
+    <div class="participants-section">
+        <h2>Registered Participants</h2>
+        <div id="participants"></div>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
